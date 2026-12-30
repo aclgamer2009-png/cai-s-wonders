@@ -19,23 +19,23 @@
 window.MUSEUM_TEXT = {
   // 0. Browser title and preview description
   site: {
-    browserTitle: "The Museum of Us",
-    browserDescription: "The Museum of Us - Walk with me through memory lane",
+    browserTitle: "Cai's Wonders",
+    browserDescription: "A gallery dedicated to Cai's 18 wonderful years",
   },
 
   // 1. ENTRANCE + TICKET
   entrance: {
     eyebrow: "An invitation, just for you",
     headingBefore: "A little museum for the things ",
-    headingAccent: "we remember.",
-    lead: "We've been wanting to visit some museums before, so I made one for us.",
+    headingAccent: "that makes you wonderful",
+    lead: "To let you know, how amazing you are",
     ticketInstruction: "Your invitation is ready. Tap the ticket to enter.",
     ticketTop: "Private collection · admit one",
-    ticketName: "The Museum of Us",
+    ticketName: "Cai's wonders",
     ticketDescription: "Valid for as many visits as you like.",
     ticketStub: "Forever",
-    note: "Take your time. There's no rush. I love you.",
-    buildingName: "MUSEUM OF US",
+    note: "A little appreciation",
+    buildingName: "CAI'S WONDERS",
     footer: "Collection no. 001   ✦   Made with love",
   },
 
